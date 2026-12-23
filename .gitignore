@@ -1,0 +1,20 @@
+# footage, frames, outputs and model weights stay out of the repository
+data/
+out/
+models/
+__pycache__/
+*.pt
+*.ck
+*.pkl
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mkv
+*.log
+work/v3/data/
+work/v3/runs/
+work/v3/preview/
+work/v4/mine/
